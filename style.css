@@ -1,0 +1,80 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 15vh 20vh 80vh 20vh;
+    align-items: stretch;
+    gap: 7px;
+    margin: 10px;
+}
+#logo{
+    border: 2px solid black;
+    border-radius: 6px;
+}
+#logo img{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: 0;
+    height: 85px;
+    width: 85px;
+}
+h1{
+    font-weight: bold;
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+aside{
+    grid-column: 1/2;
+    grid-row: 2/4;
+    border: 2px solid black;
+    border-radius: 6px;
+    background-image: url("./img/dragon_side.png");
+    height: 715px;
+    width: 230px;
+    padding-left: 25px;
+    padding-right: 30px;
+    background-repeat: no-repeat;
+}
+nav{
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+    padding-top: 20px;
+}
+nav a{
+    color: white;
+    margin: 20px;
+}
+main{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    background-color: black;
+    border: 3px solid black;
+    border-radius: 6px;
+    justify-items: center;
+}
+main img{
+    height: 200px;
+    width: auto;
+    margin: 10px;
+}
+footer{
+    background-color: black;
+    grid-column: 2/3;
+    grid-row: 4/5;
+    border: 2px solid black;
+    border-radius: 6px;
+    text-align: center;
+    padding: 30px;
+}
+
+footer a{
+    color: white;
+}
